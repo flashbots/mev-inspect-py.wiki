@@ -6,7 +6,7 @@ This often means the code was updated in a way that breaks the current docker co
 
 Rebuild the containers with:
 ```
-docker compose build
+poetry run build
 ```
 And restart changed containers with
 ```
